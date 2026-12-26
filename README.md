@@ -2,7 +2,7 @@
 
 The target is a Lebesgue-null set of initial conditions for two successive long flights with uniformly nondegenerate elliptic binaries. The first exterior body may enter the binary for the second flight. Both flights occur in the same forward time direction on a regular Newtonian trajectory.
 
-- [TwoArrivals/Model.lean](TwoArrivals/Model.lean) gives the precise hypotheses and conclusion used in [Challenge.lean](Challenge.lean). [TwoArrivals/Main.lean](TwoArrivals/Main.lean) proves the declaration selected by [comparator.json](comparator.json).
+- [Challenge.lean](Challenge.lean) states the theorem and defines its hypotheses using only Mathlib imports. [TwoArrivals/Main.lean](TwoArrivals/Main.lean) proves the corresponding declaration in the proof project. [comparator.json](comparator.json) selects it for verification.
 - [AUDIT.md](AUDIT.md) gives the mathematical proof and the volume calculation.
 - [SUBMISSION-DRAFT.md](SUBMISSION-DRAFT.md) contains the Palomar submission text.
 - [verification/README.md](verification/README.md) records the local check scope and reproduction commands.

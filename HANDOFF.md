@@ -1,6 +1,6 @@
 # Review and handoff
 
-The full theorem is `TwoArrivals.null_of_two_same_side_arrivals`. [Challenge.lean](Challenge.lean) states it using the shared encounter model and Mathlib. [TwoArrivals/Main.lean](TwoArrivals/Main.lean) proves it, and [comparator.json](comparator.json) selects it for review. The scope is jointly unbounded speed and length scales in a finite horizon, with the uniform regularity, ellipticity, separation and speed hypotheses in `HasTwoArrivals`. The exception is null in the full initial phase space.
+The full theorem is `TwoArrivals.null_of_two_same_side_arrivals`. [Challenge.lean](Challenge.lean) contains the definitions used by the statement and imports only Mathlib. [TwoArrivals/Main.lean](TwoArrivals/Main.lean) proves it, and [comparator.json](comparator.json) selects it for verification. The scope is jointly unbounded speed and length scales in a finite horizon, with the uniform regularity, ellipticity, separation and speed hypotheses in `HasTwoArrivals`. The exception is null in the full initial phase space.
 
 ## Proof map
 

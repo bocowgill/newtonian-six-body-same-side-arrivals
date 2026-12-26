@@ -1,14 +1,15 @@
 # Local verification
 
-The review target is `TwoArrivals.null_of_two_same_side_arrivals`, selected by [comparator.json](../comparator.json). The [Challenge](../Challenge.lean) imports the [encounter model](../TwoArrivals/Model.lean), whose only external library is Mathlib. The [Solution](../Solution.lean) imports the proof.
+The review target is `TwoArrivals.null_of_two_same_side_arrivals`, selected by [comparator.json](../comparator.json). The [Challenge](../Challenge.lean) includes the statement’s model definitions so it can be compiled using only Mathlib. The [Solution](../Solution.lean) imports the proof.
 
 | Check | Result |
 |---|---|
 | Lake Solution build with `--wfail` | Passed |
 | Lake Challenge build | Passed with its expected statement-placeholder warning |
+| Standalone Challenge with only dependency paths | Passed with its expected statement-placeholder warning |
 | Axioms of the full theorem | `propext`, `Classical.choice`, `Quot.sound` |
 | Lean 4.36.0 Comparator on the full Challenge and Solution exports | Accepted |
-| Local con-ron on both proof exports | Accepted |
+| Local con-ron on the full and conditional Solution exports | Accepted |
 | Palomar hosted preflight | [Full GitHub Actions workflow](https://github.com/bocowgill/newtonian-six-body-same-side-arrivals/actions/workflows/palomar-preflight.yml) |
 
 The local Comparator used separate exports and ran without Linux isolation on macOS. The independent con-ron command checks the Solution export directly. The hosted verifier uses its own sandbox and provenance checks. [Palomar verification documentation](https://github.com/PalomarRegistry/PalomarSubmission#palomar-submission)
