@@ -1,5 +1,9 @@
-ℹ [7414/7553] Replayed TwoArrivals.Coordinates
+✔ [7548/7552] Built TwoArrivals.ItineraryRegion (1.5s)
+✔ [7550/7552] Built TwoArrivals.Main (1.3s)
+✔ [7552/7552] Built Solution (1.0s)
+Build completed successfully (7552 jobs).
+ℹ [7414/7454] Replayed TwoArrivals.Coordinates
 info: TwoArrivals/Coordinates.lean:66:6: Try this:
   [apply] abel_nf
-✔ [7553/7553] Built TwoArrivals.ConditionalInverse (1.1s)
-Build completed successfully (7553 jobs).
+✔ [7454/7454] Built TwoArrivals.ConditionalInverse (1.3s)
+Build completed successfully (7454 jobs).

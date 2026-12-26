@@ -24,7 +24,7 @@ structure Itinerary where
   deriving DecidableEq
 
 def Itinerary.atFirst (I : Itinerary) (i : Fin 3) : Label :=
-  I.order (if i = 2 then 3 else ⟨i.val, by omega⟩)
+  I.order (if i = 2 then 3 else i.castSucc.castSucc.castSucc)
 
 def Itinerary.first (I : Itinerary) : Label := I.order 0
 
