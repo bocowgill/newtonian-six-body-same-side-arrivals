@@ -1,0 +1,12 @@
+module
+
+import Solution
+import TwoArrivals.ConditionalInverse
+import TwoArrivals.EventVolume
+import TwoArrivals.WindowVolume
+import TwoArrivals.ScheduledCuts
+#print axioms TwoArrivals.exists_arrivals_inverse_lipschitz
+#print axioms TwoArrivals.exists_eventVolume_estimate
+#print axioms TwoArrivals.volume_window_image
+#print axioms TwoArrivals.choose_both_scheduled_cuts
+#print axioms TwoArrivals.null_of_two_same_side_arrivals

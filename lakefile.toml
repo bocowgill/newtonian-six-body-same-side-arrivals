@@ -1,0 +1,31 @@
+name = "six_body_two_arrivals"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "SixBody"
+
+[[lean_lib]]
+name = "FiveBodyGlobalMotion"
+
+[[lean_lib]]
+name = "Challenge"
+
+
+[[lean_lib]]
+name = "TwoArrivals"
+
+[[lean_lib]]
+name = "ConditionalChallenge"
+
+[[lean_lib]]
+name = "Solution"

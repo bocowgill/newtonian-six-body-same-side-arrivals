@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ConditionalChallenge",
+  "solution_module": "TwoArrivals.ConditionalInverse",
+  "theorem_names": [
+    "TwoArrivals.exists_arrivals_inverse_lipschitz"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: "A null set for two successive same-side arrivals in the Newtonian six-body problem"
+  description: >-
+    Fix six positive point masses moving under Newtonian gravity in three
+    dimensions. An exterior body joins an elliptic binary during a first
+    arrival, and a binary of the resulting triple meets a different exterior
+    body on a second flight. The initial phase points that realize these
+    successive encounters at jointly unbounded speed and distance scales
+    under the stated uniform bounds form a Lebesgue-null set.
+  authors:
+    - Bo Cowgill
+  responsible_maintainers:
+    - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.DS
+    - math-ph
+  msc2020:
+    - "70F10"
+    - "70F16"
+    - "37N05"
+sources:
+  - title: "Research notes on two successive same-side arrivals"
+    type: original-proof
+    location: "RESEARCH-NOTE.md and AUDIT.md"
+    relationship: other
+  - title: "Two-sided elliptic encounters in the Newtonian six-body problem"
+    type: other
+    id: "https://github.com/bocowgill/newtonian-six-body-encounters/tree/1da199e966e170256bd6ae3da49761a2ddc4b14f"
+    relationship: background
+  - title: "Five-body global motion in Lean"
+    type: other
+    id: "https://github.com/truth-mines/five-body-global-motion/tree/43d3e78ee59b3d6f149a3f48da02b8c474c96ae8"
+    authors:
+      - Toru Tanaka
+    relationship: other
+    license: MIT
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex audited the proof, formalized the Newtonian comparison and the
+        measure argument in Lean 4.36.0, and prepared the review package.
+status:
+  scope: "The same-side two-arrival null theorem stated in Challenge.lean."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: TwoArrivals.null_of_two_same_side_arrivals
+      file: TwoArrivals/Main.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+fidelity:
+  divergences: >-
+    The proof uses eccentric Sundman phase. The two launch delays are fixed in
+    scaled ordinary time, while the two terminal cuts are picked from the
+    integer phase ticks. The theorem retains the length, velocity, ellipticity,
+    separation and finite-horizon assumptions from the research note.
+review:
+  status: author-verified
+  reviewers:
+    - Bo Cowgill
+  notes: >-
+    Bo Cowgill confirmed that he reviewed the formalization and approved
+    publication. The proof was checked in Lean with warnings treated as errors.
+    The local Comparator and independent con-ron checks accepted the full
+    declaration. The audit follows the incoming record dependence through the binary exchange,
+    then checks the compact replays and angular-momentum volume saving.

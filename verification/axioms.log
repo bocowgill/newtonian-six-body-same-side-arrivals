@@ -1,0 +1,5 @@
+'TwoArrivals.exists_arrivals_inverse_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoArrivals.exists_eventVolume_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoArrivals.volume_window_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoArrivals.choose_both_scheduled_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoArrivals.null_of_two_same_side_arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
